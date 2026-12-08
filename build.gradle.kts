@@ -62,7 +62,7 @@ tasks {
     processResources {
         val propertyMap = mapOf(
             "version" to project.version,
-            "minecraft_version" to toMinecraftCompat(libs.versions.minecraft.get()),
+            "minecraft_version" to ">=26.2",
                                 "jdk_version" to libs.versions.jdk.get(),
         )
 
